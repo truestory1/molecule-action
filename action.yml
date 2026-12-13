@@ -65,7 +65,7 @@ inputs:
 
 runs:
   using: docker
-  image: docker://ghcr.io/truestory1/molecule-action:latest
+  image: docker://ghcr.io/truestory1/molecule-action:latest@sha256:4025826010da6ec8522b6c37cd57d0900bcba34728d5338aebeeeb64ae174deb
   env:
     ANSIBLE_ASYNC_DIR: "/tmp/.ansible_async"
     ANSIBLE_FORCE_COLOR: "1"
